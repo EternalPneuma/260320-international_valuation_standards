@@ -1,0 +1,22 @@
+{
+  "request": {
+    "model_name": "deep-research-pro-preview-12-2025",
+    "temperature": 0.2,
+    "top_p": 0.95,
+    "top_k": 40,
+    "max_output_tokens": 8192,
+    "timeout_seconds": 1200,
+    "max_retries": 5,
+    "retry_base_delay_seconds": 2.0,
+    "retry_max_jitter_seconds": 0.8
+  },
+  "context_files": [
+    "plan.md",
+    "证券评估业务的底层逻辑.md",
+    "关于证券评估业务重大风险的提示与分析.md",
+    "对评估机构风险本质的深度审视.md"
+  ],
+  "output_dir": "outputs",
+  "output_stem": "deep_research_result",
+  "compliance_notice": "合规提示：本分析仅用于研究与教学，不构成投资建议或交易决策依据。所有输出均需由具备资质的专业人员复核后再使用。"
+}
