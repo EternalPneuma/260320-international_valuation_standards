@@ -12,3 +12,5 @@ wheels/
 
 # Runtime outputs
 logs/
+
+.DS_Store
